@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Greenhouse foliage">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9f0e1"/>
+      <stop offset="55%" stop-color="#8fc9a4"/>
+      <stop offset="100%" stop-color="#3f7f58"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#357048"/>
+      <stop offset="100%" stop-color="#1d4a2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.2" r="0.7">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <path d="M0 640 Q260 540 520 620 Q820 710 1130 600 Q1380 515 1600 590 L1600 900 L0 900 Z" fill="url(#hill)"/>
+  <path d="M0 740 Q300 680 600 745 Q900 810 1250 735 Q1440 695 1600 730 L1600 900 L0 900 Z" fill="#163c25" opacity="0.85"/>
+
+  <g fill="#2c6a44" opacity="0.5">
+    <path d="M90 900 Q60 720 150 600 Q180 740 160 900 Z"/>
+    <path d="M250 900 Q300 730 220 596 Q180 740 210 900 Z"/>
+    <path d="M1420 900 Q1460 720 1380 592 Q1340 740 1370 900 Z"/>
+    <path d="M1520 900 Q1480 740 1560 610 Q1596 750 1580 900 Z"/>
+  </g>
+
+  <g fill="#1c4c30" opacity="0.6">
+    <ellipse cx="700" cy="870" rx="210" ry="48"/>
+    <ellipse cx="1030" cy="845" rx="170" ry="40"/>
+    <ellipse cx="380" cy="860" rx="150" ry="36"/>
+  </g>
+
+  <g fill="#8fd6a4" opacity="0.28">
+    <ellipse cx="200" cy="170" rx="58" ry="26" transform="rotate(-24 200 170)"/>
+    <ellipse cx="1390" cy="210" rx="66" ry="28" transform="rotate(18 1390 210)"/>
+    <ellipse cx="880" cy="120" rx="48" ry="21" transform="rotate(-9 880 120)"/>
+    <ellipse cx="520" cy="250" rx="42" ry="19" transform="rotate(31 520 250)"/>
+    <ellipse cx="1150" cy="330" rx="52" ry="23" transform="rotate(-15 1150 330)"/>
+  </g>
+</svg>

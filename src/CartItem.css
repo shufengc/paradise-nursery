@@ -1,0 +1,172 @@
+.cart {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.cart-heading {
+  font-size: 1.7rem;
+  color: #1f5c3a;
+  margin: 0 0 1rem;
+}
+
+.cart-total {
+  font-size: 1.25rem;
+  color: #163c25;
+  margin: 0 0 0.25rem;
+}
+
+.cart-count-line {
+  margin: 0 0 1.5rem;
+  color: #51665a;
+}
+
+.cart-empty {
+  margin: 0 0 1.5rem;
+  color: #51665a;
+}
+
+.cart-list {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cart-row {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  background: #ffffff;
+  border: 1px solid #dfe9e1;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+}
+
+.cart-thumbnail {
+  width: 92px;
+  height: 92px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.cart-details {
+  flex-grow: 1;
+}
+
+.cart-item-name {
+  margin: 0 0 0.3rem;
+  font-size: 1.1rem;
+  color: #163c25;
+}
+
+.cart-unit-cost {
+  margin: 0 0 0.7rem;
+  color: #51665a;
+  font-size: 0.92rem;
+}
+
+.quantity-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.quantity-button {
+  width: 32px;
+  height: 32px;
+  font-size: 1.1rem;
+  font-family: inherit;
+  color: #1f5c3a;
+  background: #e5f1e8;
+  border: 1px solid #c3d8c9;
+  border-radius: 8px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.quantity-button:hover {
+  background: #d4e8da;
+}
+
+.quantity-value {
+  min-width: 1.75rem;
+  text-align: center;
+  font-weight: 700;
+  color: #163c25;
+}
+
+.cart-row-end {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.cart-subtotal {
+  margin: 0 0 0.6rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1f5c3a;
+}
+
+.delete-button {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.88rem;
+  font-family: inherit;
+  color: #8f2d2d;
+  background: #fbeaea;
+  border: 1px solid #efc9c9;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #f6dada;
+}
+
+.cart-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.continue-button,
+.checkout-button {
+  padding: 0.75rem 1.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  border-radius: 999px;
+  cursor: pointer;
+  border: none;
+}
+
+.continue-button {
+  color: #1f5c3a;
+  background: #d9ecdf;
+}
+
+.continue-button:hover {
+  background: #c7e2d0;
+}
+
+.checkout-button {
+  color: #ffffff;
+  background: #2f7d4f;
+}
+
+.checkout-button:hover {
+  background: #276843;
+}
+
+.checkout-message {
+  margin: 1.25rem 0 0;
+  padding: 0.85rem 1.25rem;
+  background: #fff6dc;
+  border: 1px solid #f0dca4;
+  border-radius: 10px;
+  color: #6b5312;
+  font-weight: 600;
+}

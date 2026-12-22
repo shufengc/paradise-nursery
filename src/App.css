@@ -1,0 +1,71 @@
+/* Landing page.
+   The background image is set here with background-image, and it is the
+   first thing a visitor sees behind the company name and the Get Started
+   button. The image file lives in public/background.svg, so the app serves
+   its own artwork and does not depend on any outside host. */
+.landing-page {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url('/background.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.landing-overlay {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  padding: 3rem 1.5rem;
+  background: linear-gradient(
+    180deg,
+    rgba(14, 38, 24, 0.55) 0%,
+    rgba(14, 38, 24, 0.75) 100%
+  );
+}
+
+.landing-content {
+  text-align: center;
+  color: #ffffff;
+  max-width: 44rem;
+}
+
+.company-name {
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  line-height: 1.1;
+  margin: 0 0 0.75rem;
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.company-tagline {
+  font-size: clamp(1rem, 2.4vw, 1.4rem);
+  margin: 0 0 2rem;
+  opacity: 0.92;
+}
+
+.get-started-button {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #10361f;
+  background-color: #8fd6a4;
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 2.75rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.get-started-button:hover {
+  background-color: #a6e4b8;
+  transform: translateY(-2px);
+}
+
+.get-started-button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
